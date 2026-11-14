@@ -127,6 +127,7 @@ menu:
   home: / || fa fa-home
   posts: /posts/ || fa fa-th-list
   about: /about/ || fa fa-user
+  Bitcoin Guide: /btcguide/ || fa-brands fa-bitcoin
   Asymptote:
     default: /asymptote/ || fa fa-images
 

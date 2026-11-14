@@ -107,35 +107,63 @@ L'analogie entre l'« arrière-monde » psychique et [le vide quantique](https
 
 #### La nature "psychoïde" des archétypes
 
-Jung a développé le concept d'**[archétype](https://www.afis.org/Jung-et-les-archetypes)**, non pas seulement comme des images mentales, mais comme des matrices formatrices de la réalité, qu'il appelle "psychoïdes" (qui ressemblent à la psyché mais la dépassent).
+Jung a développé le concept d'**[archétype](https://fr.wikipedia.org/wiki/Arch%C3%A9type_(psychologie_analytique))**, non pas seulement comme des images mentales, mais comme des matrices formatrices de la réalité, qu'il appelle "psychoïdes" (qui ressemblent à la psyché mais la dépassent), c'est la dimension des archétypes qui relie le monde intérieur de l'esprit aux structures extérieures de la réalité physique.
 
-Dans l'arrière-monde, les archétypes existent en dehors de l'espace et du temps et ce n'est que lorsqu'un archétype s'actualise, c'est-à-dire lorsqu'il pénètre dans le champ de la conscience humaine ou se manifeste dans la matière, qu'il se soumet à l'espace et à la flèche du temps ; avant cette manifestation, il flotte dans une a-temporalité totale.
+Ainsi, l'archétype serait une **structure de représentation** **a priori** et une tendance universelle structurant la psyché.  
+Ancré dans l'**inconscient collectif**, il exprime des modèles élémentaires de comportement et de représentation **communs à toute l'humanité** alors que sur le plan biologique, Jung le rapproche de la notion éthologique de *pattern of behaviour*, schème de comportement héréditaire fixe et stéréotypé, inscrit dans le patrimoine génétique d'une espèce.
 
-#### Le reflet quantique : Non-localité et acausalité
+**Le Soi est l'archétype central**, il constitue l'archétype supérieur de la totalité psychique, il unifie les contraires (conscient et inconscient) et sert de moteur au **processus d'individuation**, à la dynamique qui pousse chaque individu à se réaliser pleinement.
 
-Wolfgang Pauli trouve une validation éclatante de cette indifférence au temps dans les découvertes de la physique quantique de son époque :
-- En physique classique, tout événement est régi par la **causalité** : une cause A produit un effet B dans le temps.
-- Au niveau quantique, le principe de **non-localité** (l'[intrication quantique](https://youtu.be/wb2VQLwgAVg)) montre que deux particules peuvent interagir instantanément, indépendamment de la distance spatiale qui les sépare et sans aucun délai temporel ; pour Pauli, ce comportement acausal de la matière au niveau microscopique prouve que la matrice fondamentale de l'univers (l'arrière-monde) ignore le temps et l'espace classiques.
+Les autres principaux archétypes de la personnalité sont:
+* **L'Ombre**
+  Rassemble les facettes de la personnalité ignorées ou refoulées par le sujet.
+* **La Persona**
+  Représente le masque ou la « façade sociale » permettant l'adaptation en société.
+* **L'Anima et l'Animus**
+  Incarnent respectivement la part féminine inconsciente chez l'homme et la part masculine chez la femme.
+* **D'autres figures mythologiques**
+  [La Grande Mère](https://www.cgjung.net/alchimie/1989/mars.htm), [le Vieux Sage](https://www.cgjung.net/livrerouge/livre-rouge-jung-page-154.htm), [l'Enfant-divin ou le Trickster](https://www.cgjung.net/publications/archetype-puer.htm).
 
-#### La synchronicité : l'effraction de l'atemporel dans le temps
+Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps et ce n'est que lorsqu'un archétype s'actualise, c'est-à-dire lorsqu'il pénètre dans le champ de la conscience humaine ou se manifeste dans la matière, qu'il se soumet à l'espace et à la flèche du temps ; avant cette manifestation, il flotte dans une a-temporalité totale.
 
-L'indifférence au temps est la clé pour expliquer les phénomènes de **synchronicité**, ces coïncidences impossibles statistiquement, mais riches de sens.
+<a data-fancybox="vide-quantique" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/archetypes.webp" data-caption="Les archétypes seraient des structures de représentation a priori et des tendances universelles structurants la psyché. Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps."><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/archetypes-800.webp" alt="Les archétypes seraient des structures de représentation a priori et des tendances universelles structurants la psyché. Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps." loading="lazy" width="800"></a>
+
+#### Le reflet quantique de non-localité et acausalité
+
+Wolfgang Pauli trouve une validation éclatante de l'indifférence au temps de l'arrière-mode dans les découvertes de la physique quantique de son époque.  
+En physique classique, tout événement est régi par la **causalité** : une cause A produit un effet B dans le temps alors qu'en physique quantique, le principe de **non-localité** (l'[intrication quantique](https://youtu.be/wb2VQLwgAVg)) montre que deux particules peuvent interagir instantanément, indépendamment de la distance spatiale qui les sépare et sans aucun délai temporel ; pour Pauli, ce comportement acausal de la matière au niveau microscopique prouve que la matrice fondamentale de l'univers (l'arrière-monde) ignore le temps et l'espace classiques.
+
+#### La synchronicité, une effraction de l'atemporel dans le temps
+
+L'indifférence au temps est la clé pour expliquer [les phénomènes de **synchronicité**](https://www.metapsychique.org/synchronicite-et-hasard/), ces coïncidences significatives entre un événement psychique et un phénomène physique objectif sans qu'aucun lien de causalité évident ne puisse les expliquer.
 
 Lorsqu'une synchronicité se produit (par exemple, vous rêvez d'un scarabée doré et, au moment où vous le racontez, un véritable scarabée doré frappe à la fenêtre), l'événement transgresse les lois de la cause et de l'effet temporel.  
 Le livre explique que la synchronicité n'est autre qu'une **irruption fulgurante de l'arrière-monde a-temporel dans notre monde temporel** puisqu'à un niveau profond le rêve psychique et l'insecte matériel sont "noués" dans un espace hors du temps, ils peuvent apparaître simultanément dans notre conscience, liés non pas par une chaîne causale, mais par le **Sens**.
+
+La synchronicité s'appuie sur une relation de sens a priori souvent liée à un archétype plutôt que sur une simultanéité temporelle ou une causalité classique dans l'espace et le temps.  
+La science moderne se base sur le principe de reproductibilité, or les phénomènes synchronistiques sont spontanés, sporadiques et ne peuvent être provoqués par la volonté.  
+Pauli soutenait que la méthode statistique, qui lisse les événements uniques, est une approche complémentaire à la synchronicité.
+
+En discutant de la théorie de l'évolution, Pauli remet en question l'idée de Darwin selon laquelle seul le « hasard aveugle » guide l'apparition de nouvelles formes de vie.  
+Il avance l'hypothèse que des coïncidences porteuses de sens, constituant une sorte de loi naturelle finale et non-causale, pourraient corriger les fluctuations purement aléatoires de l'évolution.
+
+Si les corrélations quantiques EPR sont purement physiques et reproductibles, elles fournissent néanmoins un modèle conceptuel pour comprendre les liens acausaux. Pauli et Jung envisageaient la possibilité de corrélations holistiques similaires entre les sous-systèmes de la matière et de la psyché.  
+Jung a même suggéré à la fin de sa vie que si le rapport fondamental entre le corps et l'âme fonctionnait de manière synchronistique, alors ces phénomènes ne seraient en réalité pas rares du tout.
 
 #### Une nouvelle conception de l'Éternité
 
 En définitive, cette indifférence au temps redéfinit ce que les mystiques anciens appelaient l'Éternité.
 
 Il ne s'agit pas d'une "durée infinie", d'un temps qui ne s'arrête jamais, mais d'une **absence totale de temps**.  
-Le livre souligne comment l'alchimie, le soufisme (avec Ibn 'Arabî) ou les pratiques extrême-orientales cherchent précisément, par diverses ascèses comme l'*Imaginatio vera* ou la méditation corporelle, à reconnecter la conscience temporelle de l'individu à ce fond a-temporel et immobile de l'univers, source de toute création.
+Le livre souligne comment l'alchimie, le soufisme (avec Ibn 'Arabî) ou les pratiques extrême-orientales cherchent précisément, par diverses ascèses comme l'*[Imaginatio vera](https://surlestracesdejung.fr/audios/imagination-active-et-alchimie-un-travail-souterrain-du-moi/)* ou la méditation corporelle, à reconnecter la conscience temporelle de l'individu à ce fond a-temporel et immobile de l'univers, source de toute création.
 
 ## L'« Imaginatio vera » comme pont vers le sensible
 
 ### Incarnation des formes
 
-Dans *L'arrière-monde ou l'inconscient neutre*, le passage de la pure potentialité à la réalité concrète est un problème épistémologique majeur. Si la réalité fondamentale est unitaire, indifférenciée et sans espace-temps, par quel mécanisme produit-elle les objets sensibles et les pensées de notre monde quotidien ? Le livre identifie l'***Imaginatio vera*** comme l'opérateur de cette transmutation.
+Dans *L'arrière-monde ou l'inconscient neutre*, le passage de la pure potentialité à la réalité concrète est un problème épistémologique majeur.  
+Si la réalité fondamentale est unitaire, indifférenciée et sans espace-temps, par quel mécanisme produit-elle les objets sensibles et les pensées de notre monde quotidien ?  
+Le livre identifie l'***Imaginatio vera*** comme l'opérateur de cette transmutation.
 
 #### Le pont entre le virtuel et le sensible
 
@@ -147,20 +175,37 @@ L'inconscient neutre (ou *Unus Mundus*) est un espace de pures potentialités. P
 
 #### La distinction : Imagination vraie contre fantaisie
 
-Les auteurs insistent sur une différence fondamentale, héritée des alchimistes comme Gerhard Dorn, entre la simple rêverie et l'***Imaginatio vera***.
+Les auteurs insistent sur une différence fondamentale, héritée des alchimistes comme [Gerhard Dorn](https://fr.wikipedia.org/wiki/G%C3%A9rard_Dorn), entre la simple rêverie et l'***Imaginatio vera***.
 
-* La **fantaisie** est une activité passive, un produit subjectif et illusoire de l'ego qui isole l'individu de la réalité tangible.
-* L'**imagination vraie**, au contraire, est une action dynamique, concentrée et volontaire de la conscience.
-* Elle est considérée comme une force objective et opératoire. Elle ne s'évade pas du monde, mais agit littéralement sur lui en facilitant l'émergence des formes.
-* Par cette faculté, l'être humain offre un réceptacle actif (mental, mais aussi corporel) pour que les forces de l'arrière-monde puissent "s'habiller" de matière.
+La **fantaisie** est une activité passive, un produit subjectif et illusoire de l'ego qui isole l'individu de la réalité tangible alors que l'**imagination vraie**, au contraire, est une action dynamique, concentrée et volontaire de la conscience.  
+La distinction fondamentale repose sur l'intentionnalité, le niveau de concentration et l'impact direct sur la réalité physique ou psychologique.
+
+**La Fantaisie (La rêverie passive et stérile)**  
+C'est une fuite ou une distraction ; l'esprit vagabonde sans but précis, piloté de manière automatique par les désirs, les frustrations ou l'ego.  
+Par exemple être assis à son bureau et s'imaginer gagner au loto, vivre sur une île déserte et ne plus jamais avoir à travailler ; c'est un "film intérieur" agréable, mais qui s'arrête net dès que le téléphone sonne.  
+Cette activité est qualifiée d'"illusoire" car elle déconnecte l'individu de son environnement immédiat sans rien produire de tangible ; elle consomme de l'énergie mentale en pure perte.
+
+**L'Imaginatio Vera**  
+C'est un acte de volonté et de concentration extrême ; l'esprit ne subit pas les images, il les sculpte consciemment pour donner vie à une intuition, un concept ou une structure.  
+L'individu utilise son corps et son esprit comme un "réceptacle" pour faire passer une idée de l'état virtuel à l'état matériel.
+Par exemple **dans l'invention technique**, l'ingénieur Nikola Tesla était célèbre pour sa capacité à visualiser ses moteurs électriques avec une telle précision dans son esprit qu'il pouvait les faire "tourner" mentalement pendant des semaines pour repérer les défauts d'usure, avant même d'en construire le premier prototype physique. L'idée s'est littéralement "habillée de matière".  
+Dans un autre registre, **en psychologie Jungienne**, plutôt que de subir un cauchemar récurrent (fantaisie passive), une personne s'assoit, se concentre, et convoque consciemment la figure terrifiante de son rêve pour dialoguer avec elle ; cet effort mental intense modifie la structure psychique de la personne et guérit une phobie réelle dans son quotidien.
+Enfin **dans l'art**, un sculpteur face à un bloc de marbre ne rêvasse pas. Il maintient une tension mentale constante (l'image de l'œuvre finale) qui guide directement le mouvement physique de son ciseau.
+
+La fantaisie nous *extrait* du monde réel pour nous réfugier dans l'illusion alors que L'imagination vraie nous *ancre* dans le monde pour y incarner quelque chose de nouveau, la fantaisie se *subit*, l'imagination vraie s'*exerce*.
+
+> L'imagination vraie est considérée comme une force objective et opératoire ; elle ne s'évade pas du monde, mais agit littéralement sur lui en facilitant l'émergence des formes.  
+> Par cette faculté, l'être humain offre un réceptacle actif, mental mais aussi corporel, pour que les forces de l'arrière-monde puissent "s'habiller" de matière.
 
 #### Le rôle formateur de l'archétype
 
 Ce processus d'incarnation fait le lien direct entre la théorie des archétypes de Jung et la mécanique quantique de Wolfgang Pauli.
 
-* Dans sa dimension neutre, l'archétype est purement virtuel et irreprésentable, tout comme l'état superposé d'une particule quantique avant sa mesure.
-* L'***Imaginatio vera*** force cet archétype à "s'effondrer" dans notre réalité : elle capte une dynamique invisible pour lui donner une forme, une image symbolique ou un comportement physique.
-* C'est par ce travail imaginatif que l'unité fondamentale se scinde de façon créatrice, devenant à la fois un sens intérieur pour la psyché et une forme extérieure dans la matière.
+Dans sa dimension neutre, l'archétype est purement virtuel et irreprésentable, tout comme l'[état superposé d'une particule quantique](https://fr.wikipedia.org/wiki/Principe_de_superposition_quantique) avant sa mesure.  
+L'***Imaginatio vera*** force cet archétype à "s'effondrer" dans notre réalité : elle capte une dynamique invisible pour lui donner une forme, une image symbolique ou un comportement physique.  
+C'est par ce travail imaginatif que l'unité fondamentale se scinde de façon créatrice, devenant à la fois un sens intérieur pour la psyché et une forme extérieure dans la matière.
+
+<a data-fancybox="vide-quantique" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/imaginato-vera-fs.webp" data-caption="Le Royaume des potentialités, l'être humain comme réceptacle actif, l'incarnation matérielle, l'effondrement de l'archétype"><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/imaginato-vera-800.webp" alt="Le Royaume des potentialités, l'être humain comme réceptacle actif, l'incarnation matérielle, l'effondrement de l'archétype" loading="lazy" width="800"></a>
 
 ## Croisements avec l'alchimie et les traditions orientales
 
@@ -170,17 +215,20 @@ Dans *L'arrière-monde ou l'inconscient neutre*, l'alchimie n'est pas abordée s
 
 #### Gerhard Dorn et le retour à l'*Unus Mundus*
 
-Gerhard Dorn, médecin et alchimiste du XVIe siècle, est une figure majeure de la réflexion jungienne car il a précisément théorisé la structure fragmentée de notre réalité et la nécessité d'un retour à l'unité.
+[Gerhard Dorn](https://fr.wikipedia.org/wiki/G%C3%A9rard_Dorn), médecin et alchimiste du XVIe siècle, est une figure majeure de la réflexion jungienne car il a précisément théorisé la structure fragmentée de notre réalité et la nécessité d'un retour à l'unité.
 
-Dorn décrit le grand œuvre alchimique (la quête de la pierre philosophale) non pas comme une simple manipulation de métaux, mais comme une réunification (*conjonction*) qui s'opère en trois étapes :
+Dorn décrit le grand œuvre alchimique, la quête de la pierre philosophale, non pas comme une simple manipulation de métaux mais comme une réunification (*conjonction*) qui s'opère en trois étapes :
 
-1. **L'union mentale (Unio Mentalis) :** L'adepte doit d'abord séparer son esprit (sa raison, son âme) des appétits grossiers du corps physique pour atteindre une clarté psychologique.
-2. **La reconnexion au corps :** Cet esprit purifié doit ensuite redescendre et s'unir à nouveau au corps. L'individu devient alors un être psychosomatique complet.
-3. **L'union avec l'Unus Mundus :** C'est l'étape ultime. L'individu unifié s'unit au monde lui-même, à la matrice fondamentale de la réalité (*l'Unus Mundus* ou le monde un).
+1. **L'union mentale (Unio Mentalis)**  
+   L'adepte doit d'abord séparer son esprit, sa raison, son âme, des appétits grossiers du corps physique pour atteindre une clarté psychologique.
+2. **La reconnexion au corps**  
+   Cet esprit purifié doit ensuite redescendre et s'unir à nouveau au corps ; l'individu devient alors un être psychosomatique complet.
+3. **L'union avec l'Unus Mundus**  
+   C'est l'étape ultime, l'individu unifié s'unit au monde lui-même, à la matrice fondamentale de la réalité, *l'Unus Mundus* ou le monde un.
 
 Pour Jung et Pauli, cet *Unus Mundus* dornien est l'exact équivalent métaphorique de **l'inconscient neutre** : ce fondement où la distinction entre sujet (psyché) et objet (matière) s'efface totalement.
 
-#### Le « Travail du Mercure » : le transformateur
+#### Le « Travail du Mercure »
 
 Dans l'imaginaire alchimique, le Mercure (aussi appelé *Spiritus Mercurius* ou vif-argent) joue un rôle central. Il est le principe même de la transformation.
 
@@ -225,7 +273,6 @@ Le *Kagura Mai* est une danse rituelle très ancienne, issue de la tradition shi
 * **L'unité psychophysique :** La frontière entre l'intention de la danseuse (psyché) et son mouvement (matière) disparaît. Le corps engagé devient le point d'émergence exact où l'arrière-monde s'incarne dans le monde sensible.
 
 > **Le constat des auteurs :** Que ce soit par le soufisme, l'Aïkido ou la danse rituelle, ces traditions prouvent empiriquement ce que Pauli et Jung postulaient théoriquement. L'expérience de la non-dualité (l'union de la matière et de l'esprit) ne peut pas être seulement pensée intellectuellement ; elle doit être vécue charnellement à travers l'ascèse corporelle.
-
 
 ## Portée scientifique et épistémologique
 

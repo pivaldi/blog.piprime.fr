@@ -1,5 +1,15 @@
 #+title: Todo
 
+- Fix WARN:
+  #+BEGIN_SRC txt
+WARN  The `lazyload` theme option is deprecated and will be removed in the next version.
+WARN  Use `marked.lazyload: true` in Hexo `_config.yml` instead. hexo-renderer-marked will add `loading="lazy"` to images.
+WARN  Documentation: https://github.com/hexojs/hexo-renderer-marked#options
+WARN  The following packages are not found by `@next-theme/plugins`.
+WARN  ENOENT: no such file or directory, stat '/hexo/node_modules//mathjax/es5/output/chtml/fonts'
+WARN  Maybe you can find the solution here: https://github.com/next-theme/plugins#debug
+  #+END_SRC
+
 - See [[https://hexo.io/docs/tag-plugins][Tag Plugin]]
   #+begin_exemple
   {% blockquote David Levithan, Wide Awake %}
