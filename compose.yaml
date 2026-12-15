@@ -25,6 +25,7 @@ services:
   caddy-4-caddy-docker-proxy:
     image: blog-piprime-fr_caddy-docker-proxy
     container_name: blog-piprime-fr_caddy-docker-proxy
+    restart: unless-stopped
     build: ./caddy
     volumes:
       - ./hexo/public:/srv:ro
