@@ -179,8 +179,8 @@ class Build(unittest.TestCase):
                 self.assertIn(attendu, build(*args, titre=titre))
 
     def test_mises_a_jour(self):
-        phrase = ("Retrouve les mises à jour de ce livret sur le blog "
-                  "https://blog.piprime.fr/fr/arriere-monde/")
+        phrase = ("Les mises à jour de ce livret sont disponibles à l'adresse "
+                  '<a href="https://blog.piprime.fr/fr/arriere-monde/">blog.piprime.fr/fr/arriere-monde/</a>')
         with self.subTest("phrase"):
             self.assertEqual(self.out.count(phrase), 1)
         with self.subTest("sous la note, dans sa page"):

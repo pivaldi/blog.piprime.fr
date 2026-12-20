@@ -19,3 +19,9 @@ hexo/source/media/asymptote/**
 
 livret/build/
 __pycache__/
+# Originaux des illustrations (les .webp utilisés par l'article sont suivis)
+hexo/source/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/*.jpeg
+hexo/source/_posts/fr/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung-image-prompt.txt
+hexo/source/media/implementation-of-ddd-in-hexagonal-architecture/*.jpeg
+hexo/source/media/implementation-of-ddd-in-hexagonal-architecture/hexagonal-architecture-et-ddd.webp
+hexo/source/media/implementation-of-ddd-in-hexagonal-architecture/implementation-of-ddd-in-hexagonal-architecture.webp

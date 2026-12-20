@@ -12,7 +12,7 @@ from html import escape
 from pathlib import Path
 
 AUTEUR = "Philippe IVALDI (assisté par IA)"
-BLOG = '<a href="https://blog.piprime.fr/fr/arriere-monde/">blog.piprime.fr/fr/arriere-monde/</a>'
+BLOG = "https://blog.piprime.fr/fr/arriere-monde/"  # adresse seule : elle est aussi encodée dans le QR-code
 LINK_START = re.compile(r"\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\((?=https?://)")
 FIGURE = re.compile(
     r'<a data-fancybox[^>]*?data-src="([^"]*)"[^>]*?data-caption="([^"]*)"[^>]*>'
@@ -170,7 +170,8 @@ def build(article, note, titles, titre=None):
              f'<img src="{srcs[0]}" alt=""><p class="auteur">{AUTEUR}</p></section>')
     # Les lignes vides autour de la note laissent marked en rendre le Markdown.
     vierge = '<section class="vierge"></section>'  # verso de couverture, puis dos
-    maj = (f'<div class="maj"><p>Les mises à jour de ce livret sont disponibles à l\'adresse {BLOG}</p>'
+    lien = f'<a href="{BLOG}">{BLOG.removeprefix("https://")}</a>'
+    maj = (f'<div class="maj"><p>Les mises à jour de ce livret sont disponibles à l\'adresse {lien}</p>'
            f'{qr_svg(BLOG)}</div>')
     return "\n\n".join([cover, vierge, '<section class="note">', blank_lines(note.strip()), maj, "</section>",
                          body.strip(), annex(urls, titles), vierge]) + "\n"

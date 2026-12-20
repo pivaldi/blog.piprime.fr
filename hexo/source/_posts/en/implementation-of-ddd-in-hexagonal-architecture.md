@@ -150,7 +150,7 @@ In classic DDD, applications rely on a multi-layered architecture divided into f
 
 ## Cohabitation: Implementing Hexagonal Architecture and DDD Together
 
-![Organizational assembly of Hexagonal Architecture with Domain-Driven Design (DDD)](/media/implementation-of-ddd-in-hexagonal-architecture/hexagonal-ddd.webp)
+![Organizational assembly of Hexagonal Architecture with Domain-Driven Design (DDD)](/media/implementation-of-ddd-in-hexagonal-architecture/hexagonal-architecture-et-ddd-hex-1024.webp)
 
 ### Structural Mapping: Placing DDD Inside the Hexagon
 
