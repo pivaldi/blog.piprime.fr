@@ -72,7 +72,7 @@ Pauli en déduit que **la subjectivité, la psyché de l'observateur, est inextr
 Si la matière et l'esprit sont séparés dans notre perception quotidienne, il existe des "failles" où le dualisme s'effondre de manière fulgurante.  
 L'ouvrage met en avant le concept jungien de **[synchronicité](https://fr.wikipedia.org/wiki/Synchronicit%C3%A9)** que l'on peut définir comme **une coïncidence temporelle entre un état psychique intérieur et un événement matériel extérieur sans lien de cause à effet**.
 
-Lors d'une synchronicité, l'arrière-monde neutre fait irruption dans notre réalité divisée ; le sens intérieur et l'événement matériel coïncident, prouvant de manière empirique que la racine de la matière et la racine de l'esprit sont unies.
+Lors d'une synchronicité, l'arrière-monde neutre fait irruption dans notre réalité divisée ; le sens intérieur et l'événement matériel coïncident, ce que Jung et Pauli interprètent comme le signe que la racine de la matière et la racine de l'esprit sont unies.
 
 Ce dépassement du dualisme appelle à une **[nouvelle épistémologie](https://www.radiofrance.fr/franceculture/podcasts/le-pourquoi-du-comment-philo/qu-est-ce-que-l-epistemologie-8961993)**, une science de l'avenir qui refuserait de séparer la physique, l'étude de l'extérieur, et la psychologie, l'étude de l'intérieur, pour tenter d'approcher l'unité primordiale du monde.
 
@@ -128,8 +128,8 @@ Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps
 
 #### Le reflet quantique de non-localité et acausalité
 
-Wolfgang Pauli trouve une validation éclatante de l'indifférence au temps de l'arrière-monde dans les découvertes de la physique quantique de son époque.  
-En physique classique, tout événement est régi par la **causalité** : une cause A produit un effet B dans le temps alors qu'en physique quantique, le principe de **non-localité** (l'[intrication quantique](https://youtu.be/wb2VQLwgAVg)) montre que deux particules peuvent interagir instantanément, indépendamment de la distance spatiale qui les sépare et sans aucun délai temporel ; pour Pauli, ce comportement acausal de la matière au niveau microscopique prouve que la matrice fondamentale de l'univers (l'arrière-monde) ignore le temps et l'espace classiques.
+Wolfgang Pauli voit un écho saisissant de l'indifférence au temps de l'arrière-monde dans les découvertes de la physique quantique de son époque.  
+En physique classique, tout événement est régi par la **causalité** : une cause A produit un effet B dans le temps alors qu'en physique quantique, le principe de **non-localité** (l'[intrication quantique](https://youtu.be/wb2VQLwgAVg)) montre que deux particules peuvent rester corrélées instantanément, indépendamment de la distance spatiale qui les sépare, sans qu'aucun signal ne passe de l'une à l'autre ; pour Pauli, ce comportement acausal de la matière au niveau microscopique suggère que la matrice fondamentale de l'univers (l'arrière-monde) ignore le temps et l'espace classiques.
 
 #### La synchronicité, une effraction de l'atemporel dans le temps
 
@@ -249,7 +249,7 @@ La thèse centrale de Jung, reprise dans le livre, est que les alchimistes qui t
 > Les changements de couleur de la matière (l'œuvre au noir, au blanc, au rouge) étaient les miroirs des transformations psychiques de l'adepte.
 
 Pour Pauli, cette projection alchimique est fascinante car elle montre que l'**homme a toujours eu l'intuition que sa psyché intérieure pouvait s'imprimer dans la matière extérieure**.  
-La physique quantique, en prouvant que l'observateur modifie le système matériel observé, ne fait que traduire en équations mathématiques ce que les alchimistes, comme Dorn, tentaient de formuler avec le mythe du Mercure et de l'*Unus Mundus*.
+La physique quantique, en établissant que la mesure modifie le système matériel observé, traduirait en équations mathématiques ce que les alchimistes, comme Dorn, tentaient de formuler avec le mythe du Mercure et de l'*Unus Mundus*.
 
 ### Théophanie et ascèse corporelle
 
@@ -293,7 +293,7 @@ En devenant **un réceptacle vide**, son corps matériel se laisse animer par le
 La frontière entre l'intention de la danseuse, le psyché, et son mouvement, la matière disparaît ; la danseuse entre dans un **état d'unité psychophysique**.  
 Le corps engagé devient le point d'émergence exact où l'arrière-monde s'incarne dans le monde sensible.
 
-> Que ce soit par le soufisme, l'Aïkido ou la danse rituelle, ces traditions prouvent empiriquement ce que Pauli et Jung postulaient théoriquement.
+> Que ce soit par le soufisme, l'Aïkido ou la danse rituelle, ces traditions illustrent par l'expérience ce que Pauli et Jung postulaient théoriquement.
 > L'expérience de la non-dualité, l'union de la matière et de l'esprit, ne peut pas être seulement pensée intellectuellement ; elle doit être vécue charnellement à travers l'ascèse corporelle.
 
 ## Portée scientifique et épistémologique
@@ -307,7 +307,7 @@ Dans *L'arrière-monde ou l'inconscient neutre*, l'analogie entre la physique de
 Pendant des siècles, la science a perçu le monde physique comme un ensemble de "billes" solides (les atomes) rebondissant dans le vide, et l'esprit comme un mécanisme isolé à l'intérieur du cerveau.
 
 * **La révolution physique**  
-  La physique quantique démontre que la matière solide est une illusion.  
+  La physique quantique montre que la solidité de la matière n'est pas fondamentale.  
   La réalité fondamentale est constituée de **champs quantiques**, comme le champ électromagnétique, qui sont invisibles, immatériels et qui s'étendent dans tout l'espace.
 * **La révolution psychologique**  
   Jung applique ce modèle à la psyché.  
@@ -333,7 +333,7 @@ Les champs en physique sont caractérisés par les forces qu'ils exercent : att
 L'ouvrage montre que la psyché possède des dynamiques équivalentes.
 
 * L'énergie psychique, la *libido* chez Jung, se déplace dans le champ de l'inconscient en suivant des **lignes de force**.
-* Les archétypes agissent comme des attracteurs étranges ou des aimants : ils attirent à eux les expériences personnelles, les souvenirs et les émotions d'un individu pour former ce que Jung appelle des "complexes".
+* Les archétypes agissent comme des attracteurs ou des aimants : ils attirent à eux les expériences personnelles, les souvenirs et les émotions d'un individu pour former ce que Jung appelle des "complexes".
 
 #### Vers un champ psychophysique unifié
 
@@ -356,18 +356,18 @@ La psyché n'aurait aucune réalité objective ou influence sur le monde matéri
 
 #### La physique quantique détruit la "matière solide"
 
-C'est paradoxalement la physique de pointe, et non la mystique, qui porte le coup de grâce au matérialisme strict.  
+C'est paradoxalement la physique de pointe, et non la mystique, qui porte le coup le plus rude au matérialisme strict.  
 Pauli rappelle que la mécanique quantique a littéralement "dématérialisé" la matière.
 
 Au niveau subatomique, la matière n'est plus constituée de petits objets solides, mais de nuages de probabilités, de champs d'énergie et de relations mathématiques immatérielles.  
-Ainsi, vouloir réduire la conscience à de la "matière" n'a plus de sens épistémologique, puisque la définition classique de la matière est elle-même obsolète.
+Ainsi, pour Pauli, vouloir réduire la conscience à de la "matière" n'a plus guère de sens, puisque la définition classique de la matière est elle-même obsolète.
 
 #### L'impossibilité d'exclure l'observateur
 
 La science matérialiste repose sur **le mythe d'une objectivité totale**, où l'univers fonctionnerait comme une grande horloge mécanique indépendamment de celui qui l'observe.
 
-Pauli souligne que ce postulat est scientifiquement faux depuis l'avènement de la mécanique quantique ; le choix du dispositif expérimental par le physicien, une décision psychique et consciente donc, détermine la forme sous laquelle la particule va se manifester : onde ou corpuscule.  
-De même **la conscience participe à la création de la réalité matérielle** et l'on ne peut donc plus maintenir la conscience à l'extérieur des équations du monde sensible.
+Pauli souligne que ce postulat ne tient plus depuis l'avènement de la mécanique quantique ; le choix du dispositif expérimental par le physicien, une décision psychique et consciente donc, détermine la forme sous laquelle la particule va se manifester : onde ou corpuscule.  
+Pauli et Jung en tirent une lecture plus audacieuse, qui dépasse ce que la physique établit à elle seule : **la conscience participerait à la création de la réalité matérielle**, et l'on ne pourrait plus la maintenir à l'extérieur des équations du monde sensible.
 
 #### Le paradigme alternatif : le monisme à double aspect
 
@@ -379,12 +379,12 @@ Cet arrière-monde n'est ni esprit, ni matière, lorsqu'il émerge dans notre mo
 La conséquence la plus vertigineuse de ce nouveau paradigme est de redonner au monde sa dimension téléologique, orientée vers un but.
 
 Le matérialisme décrit un univers aveugle, muet, fruit du hasard et de la nécessité alors que le paradigme de l'inconscient neutre réintroduit le **Sens**, le *logos*, comme un principe actif de l'univers, au même titre que la gravité ou l'électromagnétisme.  
-Les synchronicités sont alors les preuves tangibles que **l'univers n'est pas seulement un agencement de molécules, mais un réseau porteur de sens où l'esprit humain et le cosmos résonnent ensemble**.
+Les synchronicités deviennent alors les indices tangibles que **l'univers n'est pas seulement un agencement de molécules, mais un réseau porteur de sens où l'esprit humain et le cosmos résonnent ensemble**.
 
 ## Le rôle de la synchronicité
 
 La synchronicité est sans doute le concept le plus célèbre né de la collaboration entre Carl Gustav Jung et Wolfgang Pauli.  
-Dans le cadre de *L'arrière-monde*, elle n'est pas vue comme une simple « coïncidence amusante », mais comme la **preuve empirique et observable que l'esprit et la matière sont liés en profondeur au sein de l'inconscient neutre**.
+Dans le cadre de *L'arrière-monde*, elle n'est pas vue comme une simple « coïncidence amusante », mais comme l'**indice empirique et observable que l'esprit et la matière sont liés en profondeur au sein de l'inconscient neutre**.
 
 ### Qu'est-ce qu'une synchronicité ?
 
@@ -409,7 +409,7 @@ Dans le cadre de leur théorie, l'Effet Pauli est analysé comme une manifestati
 
 Pauli était connu pour son extrême tension intérieure et son intellect foisonnant, parfois à la limite du débordement psychique ; l'Effet Pauli illustre l'idée qu'un champ psychique hautement chargé, l'inconscient du physicien, peut entrer en résonance a-causale avec l'environnement matériel, provoquant le chaos dans la matière environnante.
 
-> C'est la preuve vécue que l'observateur humain ne peut jamais être totalement détaché du monde matériel qu'il traverse.
+> Pour eux, c'est le signe vécu que l'observateur humain ne peut jamais être totalement détaché du monde matériel qu'il traverse.
 
 ### Le mécanisme « irruption de l'archétype »
 
@@ -449,15 +449,15 @@ Jung identifie immédiatement cette structure comme un *mandala*, le symbole uni
 * **L'axe central**, qui relie et anime les deux disques sans se confondre avec eux, est la représentation parfaite de **l'inconscient neutre**.
 
 L'impact théorique de ce rêve a été un tournant.  
-Il a fourni à Pauli et Jung l'image structurante prouvant que la physique, l'étude du mouvement, et la psychologie des profondeurs, l'étude de l'âme, n'étaient que les deux roues d'une même horloge cosmique, entraînées par un moteur invisible et unique.
+Il a fourni à Pauli et Jung l'image structurante suggérant que la physique, l'étude du mouvement, et la psychologie des profondeurs, l'étude de l'âme, n'étaient que les deux roues d'une même horloge cosmique, entraînées par un moteur invisible et unique.
 
 ### L'intrication macroscopique
 
 Pourquoi Wolfgang Pauli était-il si fasciné par ce concept psychologique ? Parce qu'il y voyait l'exact équivalent de ce qu'il observait dans le monde subatomique.
 
-En mécanique quantique, [le phénomène d'intrication quantique](https://fr.wikipedia.org/wiki/Intrication_quantique) montre que deux particules réagissent instantanément aux changements de l'une et de l'autre, quelle que soit la distance, défiant l'espace et le temps classique ; c'est la **non-localité**.  
+En mécanique quantique, [le phénomène d'intrication quantique](https://fr.wikipedia.org/wiki/Intrication_quantique) montre que deux particules restent corrélées instantanément, quelle que soit la distance qui les sépare, défiant notre intuition classique de l'espace et du temps ; c'est la **non-localité**.  
 Pauli considérait la synchronicité comme une forme de **non-localité macroscopique**.  
-Pour lui, elle prouvait que les lois acausales du monde quantique ne se limitent pas à l'infiniment petit ; elles peuvent émerger à l'échelle humaine, liant la conscience et la matière lors de moments d'intensité particulière.
+Pour lui, elle indiquait que les lois acausales du monde quantique ne se limitent pas à l'infiniment petit ; elles peuvent émerger à l'échelle humaine, liant la conscience et la matière lors de moments d'intensité particulière.
 
 En résumé, dans *L'arrière-monde*, la synchronicité est le pont absolu.  
 C'est la faille spatio-temporelle par laquelle la matrice unifiée de l'univers devient brièvement visible et tangible pour l'être humain.
@@ -476,7 +476,7 @@ Chaque pensée ou émotion (psyché) génère une sensation corporelle (matière
 Le méditant observe ces interactions constantes jusqu'à dissoudre l'illusion d'une séparation solide entre les deux.
 
 **En lien avec l'arrière-monde**, cette observation directe correspond au cheminement analytique de Jung et Pauli.  
-La synchronicité est l'événement fulgurant qui prouve à l'extérieur ce que Vipassana révèle à l'intérieur : la matière et l'esprit sont les deux faces d'un même processus dynamique ; le monisme à double aspect.
+La synchronicité est l'événement fulgurant qui manifeste à l'extérieur ce que Vipassana révèle à l'intérieur : la matière et l'esprit sont les deux faces d'un même processus dynamique ; le monisme à double aspect.
 
 ### L'effacement de l'ego et l'accès à l'inconscient neutre
 
@@ -535,7 +535,7 @@ Carl Gustav Jung appelait cela l'**[inflation psychique](https://ema.live/fr/lex
 ## Un dialogue pionnier pour la science contemporaine
 
 L'héritage fondamental de la collaboration entre Wolfgang Pauli et Carl Gustav Jung réside dans leur audace épistémologique.  
-À une époque où la science classique érigeait des murs étanches entre les disciplines, ils ont prouvé la nécessité d'un dialogue interdisciplinaire absolu.  
+À une époque où la science classique érigeait des murs étanches entre les disciplines, ils ont défendu la nécessité d'un dialogue interdisciplinaire absolu.  
 Aujourd'hui, leur modèle d'un "inconscient neutre" ne ressemble plus à une excentricité théorique, mais apparaît comme **une intuition visionnaire qui préfigurait les grands débats actuels sur la nature ultime de la réalité**.
 
 ## L'influence sur la recherche de la conscience
@@ -543,8 +543,8 @@ Aujourd'hui, leur modèle d'un "inconscient neutre" ne ressemble plus à une exc
 La remise en cause du matérialisme strict initiée par ces deux penseurs trouve aujourd'hui un écho puissant dans plusieurs champs d'étude avant-gardistes :
 
 - **La conscience quantique**  
-  Des chercheurs de premier plan, comme le physicien [Roger Penrose](https://fr.wikipedia.org/wiki/Roger_Penrose) (Prix Nobel) et le médecin [Stuart Hameroff](https://fr.wikipedia.org/wiki/Stuart_Hameroff), explorent des théories comme [le modèle "Orch-OR"](https://fr.wikipedia.org/wiki/R%C3%A9duction_objective_orchestr%C3%A9e) postulant que la conscience émerge de processus quantiques au sein du cerveau.  
-  C'est la continuation directe du pont jeté par Pauli entre l'esprit et la mécanique quantique.
+  Des chercheurs de premier plan, comme le physicien [Roger Penrose](https://fr.wikipedia.org/wiki/Roger_Penrose) (prix Nobel de physique 2020 pour ses travaux sur les trous noirs) et le médecin [Stuart Hameroff](https://fr.wikipedia.org/wiki/Stuart_Hameroff), explorent des théories, encore très débattues, comme [le modèle "Orch-OR"](https://fr.wikipedia.org/wiki/R%C3%A9duction_objective_orchestr%C3%A9e) postulant que la conscience émerge de processus quantiques au sein du cerveau.  
+  On peut y voir un prolongement du pont jeté par Pauli entre l'esprit et la mécanique quantique.
 - **[Le paradigme post-matérialiste](https://la-diversite-spirituelle.fr/conscience-creation-cerveau-emanation-esprit/)**  
   Un courant croissant de neuroscientifiques et de philosophes appelle à dépasser le réductionnisme.  
   Ils militent pour des modèles panpsychistes ou monistes, où la conscience est traitée comme une propriété fondamentale et irréductible de l'univers, rejoignant la notion de l'*Unus Mundus*.
@@ -562,3 +562,53 @@ Plutôt que de voir la nature comme un objet inerte et mécanique à exploiter s
 
 Finalement, l'ouvrage *L'arrière-monde* nous rappelle que la quête de Jung et Pauli est loin d'être terminée.  
 Formuler un cadre mathématique et psychologique unifié, capable d'embrasser à la fois l'objectivité froide de la matière et la profondeur vibrante de l'expérience humaine, reste un défi scientifique et spirituel majeur de notre époque.
+
+## Repères chronologiques
+
+- **1875** : naissance de Carl Gustav Jung à Kesswil, en Suisse.
+- **1900** : naissance de Wolfgang Pauli à Vienne.
+- **1913** : Jung rompt avec Freud et entame l'exploration personnelle de l'inconscient d'où sortira la psychologie analytique.
+- **1925** : Pauli formule le principe d'exclusion, qui explique la structure des atomes.
+- **1928** : Pauli est nommé professeur de physique théorique à l'École polytechnique fédérale de Zurich.
+- **1930** : Pauli postule l'existence d'une particule alors indétectable, le futur neutrino ; il traverse dans le même temps une grave crise personnelle.
+- **1932** : Pauli consulte Jung à Zurich. Début de son analyse, de la notation de ses rêves, dont la vision de l'Horloge du monde, et d'une correspondance qui durera vingt-cinq ans.
+- **1935** : Jung présente, sans nommer le rêveur, une série de rêves de Pauli ; il les publiera en 1944 dans *Psychologie et alchimie*.
+- **1940-1946** : Pauli passe les années de guerre à Princeton, aux États-Unis, puis revient à Zurich.
+- **1945** : Pauli reçoit le prix Nobel de physique pour le principe d'exclusion.
+- **1952** : Jung et Pauli publient ensemble *Naturerklärung und Psyche* (« Explication de la nature et psyché »), qui réunit l'essai de Jung sur la synchronicité et celui de Pauli sur les archétypes dans la pensée de Kepler.
+- **1955-1956** : Jung publie *Mysterium Conjunctionis*, son dernier grand ouvrage sur l'alchimie, où il développe l'idée d'*Unus Mundus*.
+- **1958** : Pauli meurt à Zurich, le 15 décembre.
+- **1961** : Jung meurt à Küsnacht, près de Zurich, le 6 juin.
+- **2018** : parution de *L'arrière-monde ou l'inconscient neutre*, sous la direction de Bruno Traversi et Alexandre Mercier.
+
+## Glossaire
+
+- **Acausal** : qui relie deux événements sans que l'un soit la cause de l'autre.
+- **Anicca** : mot pali désignant l'impermanence ; tout phénomène apparaît puis disparaît.
+- **Archétype** : chez Jung, forme universelle de l'inconscient collectif, invisible en elle-même, qui organise nos images, nos émotions et nos comportements.
+- **Arrière-monde** (ou **inconscient neutre**) : réalité de fond, ni psychique ni matérielle, dont l'esprit et la matière seraient deux aspects.
+- **Complémentarité** : principe de Niels Bohr selon lequel deux descriptions qui s'excluent, comme onde et particule, sont toutes deux nécessaires pour décrire un même objet.
+- **Effondrement de la fonction d'onde** : passage, lors d'une mesure, d'un ensemble de possibilités à un seul résultat observé.
+- **Épiphénomène** : phénomène secondaire, simple sous-produit d'un autre, sans influence en retour sur lui.
+- **Épistémologie** : réflexion sur la connaissance elle-même : ce que l'on peut savoir, et comment.
+- **Imaginatio vera** : « imagination vraie » des alchimistes ; imagination active, concentrée et volontaire, par opposition à la rêverie.
+- **Inconscient collectif** : couche de la psyché commune à toute l'humanité, distincte de l'inconscient personnel.
+- **Individuation** : processus par lequel une personne devient pleinement elle-même en intégrant les parts conscientes et inconscientes de sa psyché.
+- **Inflation psychique** : gonflement de l'ego qui s'identifie à une force qui le dépasse.
+- **Intrication quantique** : lien entre deux particules dont les propriétés restent corrélées quelle que soit la distance qui les sépare.
+- **Kalapa** : dans la tradition bouddhique, plus petite unité de matière, qui surgit et disparaît sans cesse.
+- **Kami** : esprit ou divinité dans le shintoïsme japonais.
+- **Libido** : chez Jung, l'énergie psychique en général, et non la seule énergie sexuelle.
+- **Mandala** : figure circulaire organisée autour d'un centre ; pour Jung, symbole de la totalité psychique.
+- **Monisme à double aspect** : idée qu'il n'existe qu'une seule réalité, qui nous apparaît sous deux faces, l'esprit et la matière.
+- **Non-localité** : propriété du monde quantique par laquelle des objets éloignés ne peuvent pas être décrits indépendamment l'un de l'autre.
+- **Ontologique** : qui concerne ce qui existe réellement, par opposition à ce qui tient à notre manière de percevoir.
+- **Psychoïde** : qualifie l'archétype dans sa dimension la plus profonde, qui n'est plus seulement psychique et touche à la matière.
+- **Sankhara** : mot pali désignant les conditionnements et réactions mentales accumulés.
+- **Soi** : chez Jung, archétype de la totalité, centre de la psyché entière et non du seul moi conscient.
+- **Superposition** : état d'un système quantique qui combine plusieurs possibilités tant qu'il n'est pas mesuré.
+- **Synchronicité** : coïncidence entre un état intérieur et un événement extérieur, reliés par le sens et non par une cause.
+- **Téléologique** : orienté vers un but, une finalité.
+- **Théophanie** : manifestation sensible du divin.
+- **Unus Mundus** : « monde un » des alchimistes ; unité originelle d'où procèdent l'esprit et la matière.
+- **Vide quantique** : état d'énergie minimale d'un champ, parcouru de fluctuations ; il n'est pas un néant, il est plutôt plein de potentialités d'existences.
