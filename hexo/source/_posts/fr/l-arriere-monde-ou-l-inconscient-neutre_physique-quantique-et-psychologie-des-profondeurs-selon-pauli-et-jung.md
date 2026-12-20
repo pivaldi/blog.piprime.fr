@@ -11,7 +11,7 @@ categories:
 - [FR, Non Tech, Psycho]
 ---
 
-<a data-fancybox="horloge-du-monde" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/l-arriere-monde-ou-l-inconscient-neutre-fs.webp" data-caption="L'arrière-monde ou l'inconscient neutre"><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/l-arriere-monde-ou-l-inconscient-neutre.webp" alt="L'arrière-monde ou l'inconscient neutre" loading="lazy" width="800" height="436"></a>
+<a data-fancybox="arriere-mode-ou-l" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/l-arriere-monde-ou-l-inconscient-neutre-fs.webp" data-caption="L'arrière-monde ou l'inconscient neutre"><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/l-arriere-monde-ou-l-inconscient-neutre.webp" alt="L'arrière-monde ou l'inconscient neutre" loading="lazy" width="800" height="436"></a>
 
 > Votre vision ne deviendra claire que lorsque vous pourrez regarder dans votre propre cœur.
 > À l’extérieur, tout paraît discordant ; à l’intérieur seulement, tout se rassemble en une unité.
@@ -65,7 +65,7 @@ Le livre montre comment l'évolution même de la physique moderne a forcé ce d�
 
 Pauli en déduit que **la subjectivité, la psyché de l'observateur, est inextricablement liée à l'objectivité, le comportement de la matière** ; le dualisme scientifique classique devient alors intenable.
 
-![Les ombres en forme de rectangle et de disque résultant de la projection d'un cylindre illustrant la nature interdépendante de la matière et de la psyché](/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/cylindre-esprit-matiere-800.webp)
+<a data-fancybox="deux-ombres" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/deux-ombres-une-realite-fs.webp" data-caption="Un même cylindre projette un disque ou un rectangle selon la direction de la lumière : matière et psyché sont deux ombres d'une seule réalité."><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/deux-ombres-une-realite-800.webp" alt="Un même cylindre projette un disque ou un rectangle selon la direction de la lumière : matière et psyché sont deux ombres d'une seule réalité." loading="lazy" width="800" height="436"></a>
 
 #### La synchronicité, un  pont entre les deux mondes
 
@@ -95,9 +95,9 @@ L'analogie entre l'« arrière-monde » psychique et [le vide quantique](https
    Cela fait directement écho à **l'« arrière-monde » décrit comme un état de potentialité pure, où les événements ne sont pas encore cristallisés dans la matière ou dans la pensée**.
 2. **L'a-temporalité de la matrice originelle**  
    Au niveau quantique fondamental, les notions classiques de temps et d'espace perdent leur rigidité, ce qui autorise des phénomènes comme [l'intrication quantique](https://fr.wikipedia.org/wiki/Intrication_quantique) où la distance et le temps séquentiel semblent abolis.  
-   Cela reflète l'idée d'un « présent éternel » indifférent à la chronologie, où tout est donné d'un seul bloc avant que l'outil perceptif humain n'impose sa grille de lecture passé-présent-futur.
+   Cela reflète l'idée du « présent éternel », avant que l'outil perceptif humain n'impose sa grille de lecture passé-présent-futur.
 3. **La conscience et la mesure comme outils de "fracture"**  
-   La conscience a besoin du cadre spatio-temporel pour percevoir et classer la réalité fracturant ainsi une réalité fondamentalement unie pour pouvoir la traiter intellectuellement.  
+   La conscience, on l'a vu, fracture une réalité fondamentalement unie pour pouvoir la traiter intellectuellement.  
    En physique quantique, c'est l'acte de mesure, l'observation, qui provoque l'effondrement de la fonction d'onde forçant [une particule à quitter son état de superposition potentielle](https://fr.wikipedia.org/wiki/Principe_de_superposition_quantique) pour adopter un état défini.  
    Dans les deux cas, l'observateur ou la conscience agit comme un prisme qui extrait un événement précis, une réalité tangible, d'un réservoir de potentiels infinis.
 
@@ -124,7 +124,7 @@ Les autres principaux archétypes de la personnalité sont:
 
 Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps et ce n'est que lorsqu'un archétype s'actualise, c'est-à-dire lorsqu'il pénètre dans le champ de la conscience humaine ou se manifeste dans la matière, qu'il se soumet à l'espace et à la flèche du temps ; avant cette manifestation, il flotte dans une a-temporalité totale.
 
-<a data-fancybox="vide-quantique" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/archetypes.webp" data-caption="Les archétypes seraient des structures de représentation a priori et des tendances universelles structurants la psyché. Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps."><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/archetypes-800.webp" alt="Les archétypes seraient des structures de représentation a priori et des tendances universelles structurants la psyché. Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps." loading="lazy" width="800"></a>
+<a data-fancybox="vide-quantique" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/archetypes.webp" data-caption="Les archétypes seraient des structures de représentation a priori et des tendances universelles structurant la psyché. Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps."><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/archetypes-800.webp" alt="Les archétypes seraient des structures de représentation a priori et des tendances universelles structurant la psyché. Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps." loading="lazy" width="800"></a>
 
 #### Le reflet quantique de non-localité et acausalité
 
@@ -133,10 +133,10 @@ En physique classique, tout événement est régi par la **causalité** : une c
 
 #### La synchronicité, une effraction de l'atemporel dans le temps
 
-L'indifférence au temps est la clé pour expliquer [les phénomènes de **synchronicité**](https://www.metapsychique.org/synchronicite-et-hasard/), ces coïncidences significatives entre un événement psychique et un phénomène physique objectif sans qu'aucun lien de causalité évident ne puisse les expliquer.
+L'indifférence au temps est la clé pour expliquer [les phénomènes de **synchronicité**](https://www.metapsychique.org/synchronicite-et-hasard/).
 
-Lorsqu'une synchronicité se produit (par exemple, vous rêvez d'un scarabée doré et, au moment où vous le racontez, un véritable scarabée doré frappe à la fenêtre), l'événement transgresse les lois de la cause et de l'effet temporel.  
-Le livre explique que la synchronicité n'est autre qu'une **irruption fulgurante de l'arrière-monde a-temporel dans notre monde temporel** puisqu'à un niveau profond le rêve psychique et l'insecte matériel sont "noués" dans un espace hors du temps, ils peuvent apparaître simultanément dans notre conscience, liés non pas par une chaîne causale, mais par le **Sens**.
+Lorsqu'une synchronicité se produit, comme dans l'épisode du scarabée doré raconté plus loin, l'événement transgresse les lois de la cause et de l'effet temporel.  
+Le livre explique que la synchronicité n'est autre qu'une **irruption fulgurante de l'arrière-monde a-temporel dans notre monde temporel** puisqu'à un niveau profond l'état psychique et l'événement matériel sont "noués" dans un espace hors du temps, ils peuvent apparaître simultanément dans notre conscience, liés non pas par une chaîne causale, mais par le **Sens**.
 
 La synchronicité s'appuie sur une relation de sens a priori souvent liée à un archétype plutôt que sur une simultanéité temporelle ou une causalité classique dans l'espace et le temps.  
 La science moderne se base sur le principe de reproductibilité, or les phénomènes synchronistiques sont spontanés, sporadiques et ne peuvent être provoqués par la volonté.  
@@ -183,11 +183,11 @@ C'est une fuite ou une distraction ; l'esprit vagabonde sans but précis, pilot
 Par exemple être assis à son bureau et s'imaginer gagner au loto, vivre sur une île déserte et ne plus jamais avoir à travailler ; c'est un "film intérieur" agréable, mais qui s'arrête net dès que le téléphone sonne.  
 Cette activité est qualifiée d'"illusoire" car elle déconnecte l'individu de son environnement immédiat sans rien produire de tangible ; elle consomme de l'énergie mentale en pure perte.
 
-**L'Imaginatio Vera**  
+**L'Imaginatio vera**  
 C'est un acte de volonté et de concentration extrême ; l'esprit ne subit pas les images, il les sculpte consciemment pour donner vie à une intuition, un concept ou une structure.  
 L'individu utilise son corps et son esprit comme un "réceptacle" pour faire passer une idée de l'état virtuel à l'état matériel.
 Par exemple **dans l'invention technique**, l'ingénieur Nikola Tesla était célèbre pour sa capacité à visualiser ses moteurs électriques avec une telle précision dans son esprit qu'il pouvait les faire "tourner" mentalement pendant des semaines pour repérer les défauts d'usure, avant même d'en construire le premier prototype physique. L'idée s'est littéralement "habillée de matière".  
-Dans un autre registre, **en psychologie Jungienne**, plutôt que de subir un cauchemar récurrent (fantaisie passive), une personne s'assoit, se concentre, et convoque consciemment la figure terrifiante de son rêve pour dialoguer avec elle ; cet effort mental intense modifie la structure psychique de la personne et guérit une phobie réelle dans son quotidien.
+Dans un autre registre, **en psychologie jungienne**, plutôt que de subir un cauchemar récurrent (fantaisie passive), une personne s'assoit, se concentre, et convoque consciemment la figure terrifiante de son rêve pour dialoguer avec elle ; cet effort mental intense modifie la structure psychique de la personne et guérit une phobie réelle dans son quotidien.
 Enfin **dans l'art**, un sculpteur face à un bloc de marbre ne rêvasse pas. Il maintient une tension mentale constante (l'image de l'œuvre finale) qui guide directement le mouvement physique de son ciseau.
 
 La fantaisie nous *extrait* du monde réel pour nous réfugier dans l'illusion alors que L'imagination vraie nous *ancre* dans le monde pour y incarner quelque chose de nouveau, la fantaisie se *subit*, l'imagination vraie s'*exerce*.
@@ -278,10 +278,10 @@ La réflexion s'ancre ensuite dans la pratique martiale, en particulier l'[Aïki
 L'Aïkido n'est pas vu ici comme un simple sport de combat, mais comme une ascèse, une discipline rigoureuse d'unification.
 
 Dans la vision occidentale classique, un combat oppose un "sujet", moi, à un "objet", l'attaquant.  
-Ueshiba cherchait à abolir cette séparation ; en Aïkido, la technique parfaite survient lorsque le pratiquant ne pense plus à se défendre, abandonnant toute intention consciente et tout calcul temporel, celà ne peut se produire que par un dépassement de l'ego.
+Ueshiba cherchait à abolir cette séparation ; en Aïkido, la technique parfaite survient lorsque le pratiquant ne pense plus à se défendre, abandonnant toute intention consciente et tout calcul temporel, cela ne peut se produire que par un dépassement de l'ego.
 
 Lorsque l'ego s'efface, le corps est mu directement par une dynamique plus profonde.  
-Ueshiba disait faire « un avec l'univers » ; en termes jungiens et paulien, le pratiquant se connecte à l'arrière-monde, son mouvement physique et la dynamique psychique de l'instant fusionnent. Il n'y a plus de retard de perception, l'action est spontanée et acausale, à l'image des particules intriquées en mécanique quantique.
+Ueshiba disait faire « un avec l'univers » ; en termes jungiens et pauliens, le pratiquant se connecte à l'arrière-monde, son mouvement physique et la dynamique psychique de l'instant fusionnent. Il n'y a plus de retard de perception, l'action est spontanée et acausale, à l'image des particules intriquées en mécanique quantique.
 
 #### Le Kagura Mai : la transe et le corps vide
 
@@ -290,7 +290,7 @@ Le *[Kagura Mai](https://youtu.be/1ZaqVi1QH54)* est une danse rituelle très anc
 La danseuse de Kagura se plonge dans un état de conscience modifiée, proche de la transe.  
 Son but est de **vider son esprit conscient de toute volonté personnelle**.  
 En devenant **un réceptacle vide**, son corps matériel se laisse animer par le *[Kami](https://www.chloeinjapan.com/les-kami/)*, l'esprit, l'énergie divine, ou l'archétype dans le vocabulaire jungien.  
-La frontière entre l'intention de la danseuse, le psyché, et son mouvement, la matière disparaît ; la danseuse entre dans un **état d'unité psychophysique**.  
+La frontière entre l'intention de la danseuse, la psyché, et son mouvement, la matière disparaît ; la danseuse entre dans un **état d'unité psychophysique**.  
 Le corps engagé devient le point d'émergence exact où l'arrière-monde s'incarne dans le monde sensible.
 
 > Que ce soit par le soufisme, l'Aïkido ou la danse rituelle, ces traditions illustrent par l'expérience ce que Pauli et Jung postulaient théoriquement.
@@ -354,12 +354,12 @@ Dans ce modèle, l'esprit humain, les émotions et les pensées ne sont considé
 La psyché n'aurait aucune réalité objective ou influence sur le monde matériel.  
 * Pour Jung et Pauli, ce postulat est une mutilation de l'expérience humaine. Il est incapable d'expliquer l'origine de la conscience subjective, le fameux "problème difficile de la conscience", ni les phénomènes où le sens intérieur semble modifier la réalité extérieure (les synchronicités).
 
-#### La physique quantique détruit la "matière solide"
+#### La "dématérialisation" de la matière
 
 C'est paradoxalement la physique de pointe, et non la mystique, qui porte le coup le plus rude au matérialisme strict.  
 Pauli rappelle que la mécanique quantique a littéralement "dématérialisé" la matière.
 
-Au niveau subatomique, la matière n'est plus constituée de petits objets solides, mais de nuages de probabilités, de champs d'énergie et de relations mathématiques immatérielles.  
+Au niveau subatomique, on l'a vu, la matière n'est plus constituée de petits objets solides, mais de nuages de probabilités, de champs d'énergie et de relations mathématiques immatérielles.  
 Ainsi, pour Pauli, vouloir réduire la conscience à de la "matière" n'a plus guère de sens, puisque la définition classique de la matière est elle-même obsolète.
 
 #### L'impossibilité d'exclure l'observateur
@@ -371,8 +371,7 @@ Pauli et Jung en tirent une lecture plus audacieuse, qui dépasse ce que la phys
 
 #### Le paradigme alternatif : le monisme à double aspect
 
-Pour remplacer le matérialisme strict sans tomber dans le piège inverse de l'idéalisme qui affirmerait que « tout n'est qu'esprit », l'ouvrage met en lumière le nouveau paradigme forgé par Jung et Pauli : il existe une source fondamentale, l'*arrière-monde* ou *l'inconscient neutre*, **une seule réalité sous-jacente**.  
-Cet arrière-monde n'est ni esprit, ni matière, lorsqu'il émerge dans notre monde tridimensionnel, il se divise et nous apparaît sous **deux aspects complémentaires** : l'aspect physique, le corps, les objets, et l'aspect psychique, l'âme, les pensées.
+Pour remplacer le matérialisme strict sans tomber dans le piège inverse de l'idéalisme qui affirmerait que « tout n'est qu'esprit », Jung et Pauli proposent le monisme à double aspect présenté plus haut : **une seule réalité sous-jacente**, ni esprit ni matière, qui se divise en émergeant dans notre monde et nous apparaît sous **deux aspects complémentaires** : l'aspect physique, le corps, les objets, et l'aspect psychique, l'âme, les pensées.
 
 #### La réintroduction du "Sens" dans l'univers
 
@@ -392,7 +391,7 @@ Jung la définit comme la coïncidence temporelle entre un état psychique, un r
 
 En physique classique, un événement `A` cause un événement `B`.  
 Dans une synchronicité, l'événement intérieur et l'événement extérieur se produisent simultanément (ou presque), non pas parce que l'un a causé l'autre, mais parce qu'ils sont l'expression d'une même racine invisible ; c'est un phénomène d'**acausalité**.  
-Ce qui relie l'événement intérieur et l'événement extérieur à ce moment précis n'est pas de l'ordre de la cause à effet mais c'est la signification profonde qu'ils revêtent pour la personne qui les vit ; **le Sens devient un lien acausal de ce qui advient**.
+Ce qui les relie à ce moment précis, c'est la signification profonde qu'ils revêtent pour la personne qui les vit ; **le Sens devient un lien acausal de ce qui advient**.
 
 ### L'Effet Pauli - quand la matière réagit au physicien
 
@@ -436,17 +435,17 @@ L'exemple clinique **du scarabée doré** est le plus célèbre de Jung, il illu
 
 ### L'Horloge du monde ou la vision géométrique de l'unité
 
-<a data-fancybox="horloge-du-monde" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/horloge-du-monde-fs.webp" data-caption="La vision de « l'Horloge du monde » par Wolfgang Pauli"><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/horloge-du-monde.webp" alt="La vision de « l'Horloge du monde » par Wolfgang Pauli." loading="lazy" width="800" height="436"></a>
+<a data-fancybox="horloge-du-monde" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/horloge-du-monde-1200.webp" data-caption="La vision de « l'Horloge du monde » par Wolfgang Pauli"><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/horloge-du-monde-800.webp" alt="La vision de « l'Horloge du monde » par Wolfgang Pauli." loading="lazy" width="800" height="436"></a>
 
 Pour comprendre l'élaboration de la notion d'inconscient neutre, le livre revient sur l'un des rêves les plus déterminants de Wolfgang Pauli, que Jung a consigné et analysé sous le nom de vision de « l'Horloge du monde » (*World Clock*).
 
 En 1932, alors que Pauli traverse une profonde crise existentielle et commence son analyse avec Jung, il fait l'expérience d'une vision d'une clarté mathématique absolue.
 
-Pauli rêve d'un mécanisme complexe et majestueux, constitué de deux grands disques ou cercles perpendiculaires, l'un horizontal, l'autre vertical, qui tournent à des rythmes différents, reliés par un axe commun. Un oiseau noir et un oiseau doré rythment ce mouvement…  
-Jung identifie immédiatement cette structure comme un *mandala*, le symbole universel de la totalité et de l'ordre cosmique, *l'Unus Mundus*, mais c'est un mandala exprimé dans le langage d'un physicien moderne :
+Pauli rêve d'un mécanisme complexe et majestueux, constitué de deux grands disques ou cercles perpendiculaires, l'un horizontal, l'autre vertical, qui tournent à des rythmes différents, partageant un même centre. L'ensemble est porté par un oiseau noir et entouré d'un anneau d'or, dont la rotation obéit à trois rythmes emboîtés.  
+Jung identifie immédiatement cette structure comme un *mandala*, le symbole universel de la totalité et de l'ordre cosmique, *l'Unus Mundus*, mais c'est un mandala exprimé dans le langage d'un physicien moderne, que l'on peut lire ainsi :
 * Le disque vertical représente la dimension du temps et de l'espace (le monde physique, soumis à la causalité).
 * Le disque horizontal représente l'atemporalité (le monde psychique et spirituel).
-* **L'axe central**, qui relie et anime les deux disques sans se confondre avec eux, est la représentation parfaite de **l'inconscient neutre**.
+* **Le centre commun**, qui relie et anime les deux disques sans appartenir à l'un plus qu'à l'autre, est la représentation parfaite de **l'inconscient neutre**.
 
 L'impact théorique de ce rêve a été un tournant.  
 Il a fourni à Pauli et Jung l'image structurante suggérant que la physique, l'étude du mouvement, et la psychologie des profondeurs, l'étude de l'âme, n'étaient que les deux roues d'une même horloge cosmique, entraînées par un moteur invisible et unique.
@@ -455,7 +454,7 @@ Il a fourni à Pauli et Jung l'image structurante suggérant que la physique, l'
 
 Pourquoi Wolfgang Pauli était-il si fasciné par ce concept psychologique ? Parce qu'il y voyait l'exact équivalent de ce qu'il observait dans le monde subatomique.
 
-En mécanique quantique, [le phénomène d'intrication quantique](https://fr.wikipedia.org/wiki/Intrication_quantique) montre que deux particules restent corrélées instantanément, quelle que soit la distance qui les sépare, défiant notre intuition classique de l'espace et du temps ; c'est la **non-localité**.  
+En mécanique quantique, [le phénomène d'intrication quantique](https://fr.wikipedia.org/wiki/Intrication_quantique) défie, on l'a vu, notre intuition classique de l'espace et du temps ; c'est la **non-localité**.  
 Pauli considérait la synchronicité comme une forme de **non-localité macroscopique**.  
 Pour lui, elle indiquait que les lois acausales du monde quantique ne se limitent pas à l'infiniment petit ; elles peuvent émerger à l'échelle humaine, liant la conscience et la matière lors de moments d'intensité particulière.
 
@@ -538,7 +537,7 @@ L'héritage fondamental de la collaboration entre Wolfgang Pauli et Carl Gustav 
 À une époque où la science classique érigeait des murs étanches entre les disciplines, ils ont défendu la nécessité d'un dialogue interdisciplinaire absolu.  
 Aujourd'hui, leur modèle d'un "inconscient neutre" ne ressemble plus à une excentricité théorique, mais apparaît comme **une intuition visionnaire qui préfigurait les grands débats actuels sur la nature ultime de la réalité**.
 
-## L'influence sur la recherche de la conscience
+### L'influence sur la recherche de la conscience
 
 La remise en cause du matérialisme strict initiée par ces deux penseurs trouve aujourd'hui un écho puissant dans plusieurs champs d'étude avant-gardistes :
 
@@ -552,13 +551,13 @@ La remise en cause du matérialisme strict initiée par ces deux penseurs trouve
   Des physiciens contemporains suggèrent que l'"information" pourrait être la brique élémentaire de la réalité matérielle.  
   Cette perspective s'aligne remarquablement avec l'idée d'un "Sens" archétypique et invisible qui informe et structure le monde visible.
 
-## Une nouvelle écologie de l'esprit
+### Une nouvelle écologie de l'esprit
 
 En réintégrant la subjectivité humaine et la notion de Sens au cœur de la matière, le modèle Jung-Pauli dépasse le cadre strictement scientifique.   
 Il offre des ressources philosophiques précieuses pour repenser notre rapport à l'environnement.  
 Plutôt que de voir la nature comme un objet inerte et mécanique à exploiter selon une vision dualiste, leur héritage invite à la considérer comme le miroir intime de notre propre psyché, inspirant aujourd'hui les [approches holistiques](https://fr.wikipedia.org/wiki/Holisme) et [l'écopsychologie](https://www.eco-psychologie.org/l-%C3%A9copsychologie-c-est-quoi).
 
-## Le défi inachevé du XXIe siècle
+### Le défi inachevé du XXIe siècle
 
 Finalement, l'ouvrage *L'arrière-monde* nous rappelle que la quête de Jung et Pauli est loin d'être terminée.  
 Formuler un cadre mathématique et psychologique unifié, capable d'embrasser à la fois l'objectivité froide de la matière et la profondeur vibrante de l'expérience humaine, reste un défi scientifique et spirituel majeur de notre époque.
@@ -612,3 +611,12 @@ Formuler un cadre mathématique et psychologique unifié, capable d'embrasser à
 - **Théophanie** : manifestation sensible du divin.
 - **Unus Mundus** : « monde un » des alchimistes ; unité originelle d'où procèdent l'esprit et la matière.
 - **Vide quantique** : état d'énergie minimale d'un champ, parcouru de fluctuations ; il n'est pas un néant, il est plutôt plein de potentialités d'existences.
+
+## Bibliographie
+
+- Bruno Traversi et Alexandre Mercier (dir.), *L'arrière-monde ou l'inconscient neutre : physique quantique et psychologie des profondeurs selon W. Pauli et C. G. Jung*, préface d'Antonio Sparzani, 2018.
+- Wolfgang Pauli et Carl Gustav Jung, *Correspondance 1932-1958*, édition établie par C. A. Meier, traduction de Françoise Périgaut, Albin Michel, 2000.
+- Carl Gustav Jung, *Synchronicité et Paracelsica*, Albin Michel, 1988.
+- Carl Gustav Jung, *Psychologie et alchimie*, Buchet/Chastel, 1970. On y trouve la série des rêves de Pauli et la vision de l'Horloge du monde.
+- Carl Gustav Jung, *Mysterium conjunctionis*, Albin Michel, 2 volumes.
+- Bruno Traversi, *Le corps inconscient et l'âme du monde selon C. G. Jung et W. Pauli*, L'Harmattan, 2016.
