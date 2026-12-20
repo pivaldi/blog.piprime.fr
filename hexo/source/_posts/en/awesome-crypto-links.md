@@ -277,6 +277,8 @@ information purposes only and does not constitute a recommendation.
 
 [How to receive and withdraw Bitcoin without ID verification?](https://www.reddit.com/r/BitcoinBeginners/comments/14q55z1/how_to_receive_and_withdraw_bitcoin_without_id/?rdt=35423).
 
+* [BIM Exchange](https://exchange.bim.finance/): BIM Exchange is designed as a non-custodial, decentralized finance interface and aggregation layer providing users with access to blockchain protocols and third-party services.
+* [MtPelerin](https://www.mtpelerin.com/): team of entrepreneurs working on the creation of a new kind of financial institution in Geneva, Switzerland.
 * [Bitcoin ATM Map](https://coinatmradar.com/): find where to buy or sell bitcoins and other cryptocurrencies for cash.
 * [RetoSwap](https://retoswap.com/): direct exchange (P2P), without intermediaries.
 * [Mexc](https://www.mexc.com/) based in China.

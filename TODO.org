@@ -1,15 +1,72 @@
 #+title: Todo
 
-- Fix WARN:
-  #+BEGIN_SRC txt
-WARN  The `lazyload` theme option is deprecated and will be removed in the next version.
-WARN  Use `marked.lazyload: true` in Hexo `_config.yml` instead. hexo-renderer-marked will add `loading="lazy"` to images.
-WARN  Documentation: https://github.com/hexojs/hexo-renderer-marked#options
-WARN  The following packages are not found by `@next-theme/plugins`.
-WARN  ENOENT: no such file or directory, stat '/hexo/node_modules//mathjax/es5/output/chtml/fonts'
-WARN  Maybe you can find the solution here: https://github.com/next-theme/plugins#debug
-  #+END_SRC
+* Warnings
 
+#+BEGIN_SRC txt
+(node:2764708) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+    at urlParse (node:url:137:13)
+    at Hexo.<anonymous> (/home/pi/code/pi/piprime-blog/hexo/themes/next/scripts/filters/post.js:16:22)
+    at Hexo.tryCatcher (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/util.js:16:23)
+    at Hexo.<anonymous> (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/method.js:15:34)
+    at /home/pi/code/pi/piprime-blog/hexo/node_modules/hexo/dist/extend/filter.js:62:67
+    at tryCatcher (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/util.js:16:23)
+    at Object.gotValue (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/reduce.js:166:18)
+    at Object.gotAccum (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/reduce.js:155:25)
+    at Object.tryCatcher (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/util.js:16:23)
+    at Promise._settlePromiseFromHandler (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/promise.js:547:31)
+    at Promise._settlePromise (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/promise.js:604:18)
+    at Promise._settlePromiseCtx (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/promise.js:641:10)
+    at _drainQueueStep (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/async.js:97:12)
+    at _drainQueue (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/async.js:86:9)
+    at Async._drainQueues (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/async.js:102:5)
+    at Async.drainQueues (/home/pi/code/pi/piprime-blog/hexo/node_modules/bluebird/js/release/async.js:15:14)
+#+END_SRC
+
+
+* Security
+
+#+BEGIN_SRC txt
+>  nuclei -target https://blog.piprime.fr
+WARNING: sonic/ast only supports (go1.17~1.26 and amd64 CPU) or (go1.20~1.26 and arm64 CPU), but your environment is not suitable and will fallback to encoding/json
+
+                     __     _
+   ____  __  _______/ /__  (_)
+  / __ \/ / / / ___/ / _ \/ /
+ / / / / /_/ / /__/ /  __/ /
+/_/ /_/\__,_/\___/_/\___/_/   v3.11.1
+
+		projectdiscovery.io
+
+[INF] Current nuclei version: v3.11.1 (latest)
+[INF] Current nuclei-templates version: v10.5.2 (latest)
+[INF] New templates added in latest release: 121
+[INF] Templates loaded for current scan: 11330
+[INF] Executing 11330 signed templates from projectdiscovery/nuclei-templates
+[INF] Targets loaded for current scan: 1
+[INF] Templates clustered: 2737 (Reduced 2602 Requests)
+[tls-version] [ssl] [info] blog.piprime.fr:443 ["tls12"]
+[tls-version] [ssl] [info] blog.piprime.fr:443 ["tls13"]
+[options-method] [http] [info] https://blog.piprime.fr ["GET, HEAD"]
+[INF] Skipped blog.piprime.fr:5814 from target list as found unresponsive permanently: Get "https://blog.piprime.fr:5814/autopass": cause="port closed or filtered" address=blog.piprime.fr:5814 chain="connection refused"
+[http-missing-security-headers:cross-origin-resource-policy] [http] [info] https://blog.piprime.fr
+[http-missing-security-headers:x-permitted-cross-domain-policies] [http] [info] https://blog.piprime.fr
+[http-missing-security-headers:cross-origin-embedder-policy] [http] [info] https://blog.piprime.fr
+[http-missing-security-headers:cross-origin-opener-policy] [http] [info] https://blog.piprime.fr
+[email-extractor] [http] [info] https://blog.piprime.fr ["blog.daylong008@passmail.net"]
+[google-floc-disabled] [http] [info] https://blog.piprime.fr
+[weak-csp-detect:unsafe-script-src] [http] [info] https://blog.piprime.fr ["default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; object-src 'none'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"]
+[metatag-cms] [http] [info] https://blog.piprime.fr ["Hexo 8.1.2"]
+[tech-detect:font-awesome] [http] [info] https://blog.piprime.fr
+[tech-detect:caddy] [http] [info] https://blog.piprime.fr
+[INF] Skipped blog.piprime.fr:4040 from target list as found unresponsive permanently: cause="port closed or filtered" address=blog.piprime.fr:4040 chain="connection refused; got err while executing https://blog.piprime.fr:4040/jobs/"
+[ssl-issuer] [ssl] [info] blog.piprime.fr:443 ["Let's Encrypt"]
+[ssl-dns-names] [ssl] [info] blog.piprime.fr:443 ["blog.piprime.fr"]
+[INF] Scan completed in 2m. 15 matches found.
+[INF] HTTP connections: 13756 total, 2181 new, 11575 reused (84.1%)
+#+END_SRC
+
+
+* Plugin
 - See [[https://hexo.io/docs/tag-plugins][Tag Plugin]]
   #+begin_exemple
   {% blockquote David Levithan, Wide Awake %}
