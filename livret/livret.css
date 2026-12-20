@@ -1,0 +1,233 @@
+/* Mise en page imprimée du livret, par-dessus le markdown.css de md-to-pdf. */
+
+@page {
+  size: A4;
+  margin: 22mm 24mm 24mm;
+  @bottom-center {
+    content: counter(page);
+    font-size: 9pt;
+    color: #555;
+  }
+}
+
+@page :first {
+  @bottom-center {
+    content: none;
+  }
+}
+
+/* Pages blanches (verso de couverture, dos du livret) : sans numéro */
+@page vierge {
+  @bottom-center {
+    content: none;
+  }
+}
+
+.vierge {
+  page: vierge;
+  height: 1mm;
+}
+
+body {
+  /* Police fixée ici pour un rendu identique sur toute machine (sinon elle
+     dépend de la police système). Changer de police change le nombre de pages. */
+  font-family: "Gentium Plus", "DejaVu Serif", serif;
+  font-size: 11.1pt; /* à ajuster pour tomber sur un multiple de 4 pages */
+  line-height: 1.45;
+  text-align: justify;
+  hyphens: auto;
+  color: #000;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  text-align: left;
+  hyphens: none;
+  break-after: avoid;
+}
+
+h2 {
+  font-size: 1.5em;
+  padding-top: 1em;
+}
+
+/* Les annexes de fin (chronologie, glossaire, bibliographie) ouvrent une page.
+   Retirer un sélecteur ici est un moyen de regagner une page. */
+h2[id="repères-chronologiques"],
+h2[id="glossaire"] {
+  break-before: page;
+  padding-top: 0;
+}
+
+/* Glossaire : corps réduit pour tenir sur une seule page */
+h2[id="glossaire"] + ul {
+  font-size: 0.89em; /* glossaire */
+}
+h3 {
+  font-size: 1.2em;
+}
+h4 {
+  font-size: 1em;
+}
+
+p {
+  orphans: 3;
+  widows: 3;
+}
+blockquote,
+li,
+tr {
+  break-inside: avoid;
+}
+hr {
+  display: none;
+}
+
+a {
+  color: inherit;
+}
+
+.ref {
+  font-size: 0.72em;
+  vertical-align: super;
+  line-height: 0;
+  margin-left: 0.1em;
+  font-weight: normal;
+  font-style: normal;
+  color: #444;
+}
+
+/* Couverture et note personnelle : une page chacune */
+.couverture,
+.note {
+  height: 245mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  break-after: page;
+}
+
+.couverture {
+  align-items: center;
+  text-align: center;
+}
+/* Les lignes du titre viennent de titre.txt et ne sont pas recoupées :
+   réduire font-size si une ligne dépasse la largeur de la page. */
+.couverture h1 {
+  font-size: 15pt;
+  line-height: 1.4;
+  text-align: center;
+  padding: 0 0 12mm;
+  white-space: nowrap;
+}
+.couverture img {
+  width: 100%;
+}
+.couverture .auteur {
+  font-size: 13pt;
+  margin-top: 14mm;
+}
+
+.note {
+  padding: 0 18mm;
+  font-style: italic;
+  text-align: left;
+  hyphens: none;
+}
+
+/* Une ligne vide supplémentaire dans note.md = une ligne d'espace */
+.saut {
+  height: 1.45em;
+}
+
+/* Renvoi vers l'article du blog, sous la note */
+/* Toute la largeur de la page et pas de retour à la ligne : l'adresse ne doit pas être coupée. */
+.maj {
+  margin: 22mm -18mm 0;
+  text-align: center;
+  font-style: normal;
+  font-size: 0.9em;
+  white-space: nowrap;
+}
+.maj svg {
+  width: 28mm;
+  height: 28mm;
+  margin-top: 3mm;
+}
+
+/* Illustrations */
+figure {
+  margin: 1.2em 0;
+  break-inside: avoid;
+  text-align: center;
+}
+figure img {
+  width: 100%;
+}
+figcaption {
+  font-size: 9pt;
+  font-style: italic;
+  padding-top: 0.4em;
+  text-align: center;
+  hyphens: none;
+}
+
+/* Tableaux */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+  break-inside: avoid;
+  text-align: left;
+  hyphens: none;
+}
+th,
+td {
+  border: 0.5pt solid #888;
+  padding: 0.35em 0.6em;
+  vertical-align: top;
+}
+
+/* Annexe des liens */
+.annexe {
+  break-before: page;
+}
+.annexe .chapeau {
+  font-style: italic;
+  margin-bottom: 6mm;
+}
+.liens {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 5mm 8mm;
+}
+.lien {
+  display: flex;
+  gap: 4mm;
+  align-items: center;
+  break-inside: avoid;
+}
+.lien svg {
+  width: 28mm;
+  height: 28mm;
+  flex: none;
+}
+.lien p {
+  margin: 0;
+  font-size: 9.5pt;
+  line-height: 1.3;
+  text-align: left;
+  hyphens: none;
+}
+.lien .ref {
+  font-size: 1em;
+  vertical-align: baseline;
+  line-height: inherit;
+  margin: 0;
+  color: #000;
+}
+.site {
+  color: #555;
+}

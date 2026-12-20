@@ -1,7 +1,7 @@
 ---
 title: "Exploration du lien fondamental entre l'esprit et la matière d'après C.G. Jung et W. Pauli"
 description: "Comment Wolfgang Pauli, un des pères de la mécanique quantique, et le psychanalyste Carl Gustav Jung conceptualisent et explorent le lien fondamental entre l’esprit et la matière"
-id: l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung
+id: arriere-monde
 tree_view: true
 date: 2026-08-23 12:00:00
 tags: [jung]
@@ -13,9 +13,9 @@ categories:
 
 <a data-fancybox="arriere-mode-ou-l" data-src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/l-arriere-monde-ou-l-inconscient-neutre-fs.webp" data-caption="L'arrière-monde ou l'inconscient neutre"><img src="/media/l-arriere-monde-ou-l-inconscient-neutre_physique-quantique-et-psychologie-des-profondeurs-selon-pauli-et-jung/l-arriere-monde-ou-l-inconscient-neutre.webp" alt="L'arrière-monde ou l'inconscient neutre" loading="lazy" width="800" height="436"></a>
 
-> Votre vision ne deviendra claire que lorsque vous pourrez regarder dans votre propre cœur.
-> À l’extérieur, tout paraît discordant ; à l’intérieur seulement, tout se rassemble en une unité.
-> Qui regarde à l’extérieur rêve ; qui regarde à l’intérieur s’éveille.
+> Votre vision ne deviendra claire que lorsque vous pourrez regarder dans votre propre cœur.  
+> À l’extérieur, tout paraît discordant ; à l’intérieur seulement, tout se rassemble en une unité.  
+> Qui regarde à l’extérieur rêve ; qui regarde à l’intérieur s’éveille.  
 > -- C. G. Jung (lettre à Fanny Bowditch, 22 octobre 1916)
 
 L'ouvrage collectif [L'arrière-monde ou l'inconscient neutre](https://cgjungfrance.com/2018/02/larriere-monde-ou-linconscient-neutre-physique-quantique-et-psychologie-des-profondeurs-selon-w-pauli-et-c-g-jung/), dirigé par **Bruno Traversi** et **Alexandre Mercier** avec une préface du physicien Antonio Sparzani, s'appuie sur la correspondance historique menée pendant 25 ans entre le physicien quantique **[Wolfgang Pauli](https://www.universalis.fr/encyclopedie/wolfgang-pauli/2-le-principe-d-exclusion/)** et le psychanalyste **[Carl Gustav Jung](https://cgjungfrance.com/accueil/decouvrir-c-g-jung/)**. Le livre explore le problème psychophysique, c'est-à-dire le lien fondamental entre l'esprit et la matière.
@@ -113,13 +113,13 @@ Ancré dans l'**inconscient collectif**, il exprime des modèles élémentaires 
 **Le Soi est l'archétype central**, il constitue l'archétype supérieur de la totalité psychique, il unifie les contraires (conscient et inconscient) et sert de moteur au **processus d'individuation**, à la dynamique qui pousse chaque individu à se réaliser pleinement.
 
 Les autres principaux archétypes de la personnalité sont:
-* **L'Ombre**
+* **L'Ombre**  
   Rassemble les facettes de la personnalité ignorées ou refoulées par le sujet.
-* **La Persona**
+* **La Persona**  
   Représente le masque ou la « façade sociale » permettant l'adaptation en société.
-* **L'Anima et l'Animus**
+* **L'Anima et l'Animus**  
   Incarnent respectivement la part féminine inconsciente chez l'homme et la part masculine chez la femme.
-* **D'autres figures mythologiques**
+* **D'autres figures mythologiques**  
   [La Grande Mère](https://www.cgjung.net/alchimie/1989/mars.htm), [le Vieux Sage](https://www.cgjung.net/livrerouge/livre-rouge-jung-page-154.htm), [l'Enfant-divin ou le Trickster](https://www.cgjung.net/publications/archetype-puer.htm).
 
 Les archétypes existent dans l'arrière-monde en dehors de l'espace et du temps et ce n'est que lorsqu'un archétype s'actualise, c'est-à-dire lorsqu'il pénètre dans le champ de la conscience humaine ou se manifeste dans la matière, qu'il se soumet à l'espace et à la flèche du temps ; avant cette manifestation, il flotte dans une a-temporalité totale.
@@ -488,7 +488,7 @@ En se dépouillant de ces filtres réactifs, la conscience du pratiquant de Vipa
 
 L'un des parallèles les plus saisissants se trouve dans la façon dont la matière est perçue à un stade avancé de la méditation, par rapport à la physique quantique chère à Pauli.
 
-Pauli affirme que la matière solide n'existe pas ; tout n'est qu'un champ d'énergie invisible, le champ quantique, qui vibre et produit des particules éphémères.  
+Pour Pauli, la solidité de la matière n'est qu'une apparence ; à l'échelle la plus fine, elle se résout en champs quantiques invisibles, dont les particules ne sont que des excitations passagères.  
 Cette vision peut être rapprochée de celle du Bouddha et des méditants avancés de Vipassana qui décrivent la matière corporelle non pas comme solide, mais comme composée de minuscules particules appelées *[kalapas](https://en.wikipedia.org/wiki/Kalapa_(atomism))*, qui surgissent et disparaissent à une vitesse vertigineuse ; c'est [la loi de l'impermanence](https://dhammadana.org/dhamma/3_caracteristiques/anicca.htm) ou *Anicca*.  
 Dans les deux cas, la matière perd sa solidité tridimensionnelle pour devenir une simple fréquence vibratoire ; c'est à ce niveau subtil que l'interaction directe entre l'intention mentale, la psyché, et la structuration de la matière s'opère.
 

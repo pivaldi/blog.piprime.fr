@@ -16,3 +16,6 @@ hexo/source/media/asymptote/**
 .env
 .env
 .env
+
+livret/build/
+__pycache__/
