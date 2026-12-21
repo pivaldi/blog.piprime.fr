@@ -1,6 +1,6 @@
 SHELL := /bin/bash
 .DEFAULT_GOAL := all
-HEXO = node --trace-deprecation node_modules/hexo-cli/bin/hexo
+HEXO = node --trace-deprecation --disable-warning=DEP0169 node_modules/hexo-cli/bin/hexo
 
 .PHONY: all
 all: deploy
