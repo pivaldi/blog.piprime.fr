@@ -15,7 +15,7 @@ Voici un recueil de maximes, pensées et proverbes que j'aime me remémorer.
 
 > Réussir c'est mettre en adéquation ses efforts avec ses capacités.
 
-> Le juste milieu est dans l'égal possible des extrêmes.  
+> Le juste milieu est dans l'égal possibilité des extrêmes.  
 >  -- Lao-tseu
 
 > Ma consicence est ma prison, mon devenir est :
