@@ -314,6 +314,12 @@ Pendant des siècles, la science a perçu le monde physique comme un ensemble de
   L'esprit n'est pas un conteneur fermé, mais un **champ dynamique psychique** qui déborde la conscience individuelle.  
   L'inconscient collectif est conceptualisé comme un champ d'énergie invisible, semblable à un champ magnétique, qui structure et oriente la pensée humaine.
 
+> Concernant la matière, nous avons eu tout faux.  
+> Ce que nous avons appelé matière est une énergie dont la vibration a été abaissée au point d'être perceptible par les sens.  
+> La matière est l'esprit réduit au point d'être visible.  
+> Il n'y a pas de matière.  
+> -- Albert Eistein
+
 #### L'émergence des particules et des archétypes
 
 L'analogie devient frappante lorsqu'on observe comment ces champs invisibles produisent des phénomènes concrets et observables dans notre réalité…
